@@ -688,5 +688,65 @@
     "githubUrl": "",
     "createdAt": "2024-01-01T00:00:00.000Z",
     "updatedAt": "2026-12-18T10:58:11.938Z"
+  },
+  {
+    "id": 15,
+    "title": "Epsidra Redranded",
+    "description": "Contributed to the frontend development and enhancement of Epsidra Redranded, a sports prediction platform focused on delivering interactive user experiences and real-time sporting information. Worked on integrating sports data APIs, developing responsive interfaces, implementing application features, and improving the overall performance and usability of the platform.",
+    "category": "Frontend",
+    "image": "https://res.cloudinary.com/drjxnqxyy/image/upload/v1797593609/portfolio/projects/u3iosjrb4tplqzv9oept.png",
+    "slug": "epsidra-redranded",
+    "overview": "Contributed to the frontend development and enhancement of Epsidra Redranded, a sports prediction platform focused on delivering interactive user experiences and real-time sporting information. Worked on integrating sports data APIs, developing responsive interfaces, implementing application features, and improving the overall performance and usability of the platform.",
+    "role": "Frontend Developer / Hybrid Stack Engineer",
+    "tasks": [
+      "Developed responsive and reusable frontend components for the Epsidra Redranded platform",
+      "Integrated REST APIs to retrieve and display sporting events",
+      "match information",
+      "and prediction data",
+      "Implemented dynamic interfaces for presenting real-time sports information and prediction opportunities",
+      "Managed API communication",
+      "application state",
+      "and user interactions",
+      "Implemented environment-aware API configurations to support development",
+      "staging",
+      "and production environments",
+      "Optimized frontend rendering and application performance across different devices",
+      "Collaborated on integrating frontend functionality with backend services"
+    ],
+    "achievements": [
+      "Delivered responsive interfaces for an improved sports prediction experience",
+      "Integrated external and internal API services to support dynamic sports data",
+      "Improved application maintainability through reusable frontend components",
+      "Enhanced user experience through responsive layouts and optimized application interactions",
+      "Implemented environment-specific configurations for more reliable application deployments"
+    ],
+    "challenges": [
+      "Handling dynamic sports data and frequent API updates",
+      "Maintaining consistent data synchronization between frontend and backend services",
+      "Managing different API endpoints and data sources across deployment environments",
+      "Ensuring responsive performance while rendering dynamic sporting events and prediction information"
+    ],
+    "solutions": [
+      "Integrated API services with structured data handling and appropriate error management",
+      "Implemented efficient state management and reusable frontend components",
+      "Separated environment configuration from application logic to support development",
+      "staging",
+      "and production",
+      "Optimized component rendering and API communication to improve responsiveness",
+      "Implemented responsive layouts to ensure consistent experiences across desktop and mobile devices"
+    ],
+    "technologies": [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "REST APIs",
+      "Tailwind CSS",
+      "Git"
+    ],
+    "liveUrl": "https://epsidra.com",
+    "githubUrl": "",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2026-12-18T11:33:44.655Z"
   }
 ]
