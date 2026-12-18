@@ -258,7 +258,7 @@ export default function PortfolioPage() {
                 <div className="w-9 h-9 rounded-full bg-linear-to-r from-purple-600 to-purple-800 flex items-center justify-center text-white font-bold mr-2">B</div>
                 <span className='text-purple-700 font-semibold text-lg'>Boniface</span>
               </div>
-              <p className="text-purple-800 mt-2">Full-Stack JavaScript/TypeScript Engineer</p>
+              <p className="text-purple-800 mt-2">Full-Stack | DevOps | AWS Cloud Engineer</p>
             </div>
 
             {/* Social Links */}

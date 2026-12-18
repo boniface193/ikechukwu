@@ -47,9 +47,9 @@ const TechStack = () => {
       category: 'DevOps & Tools',
       color: 'from-purple-500 to-purple-600',
       tech: [
-        { name: 'AWS', icon: SiAmazon, level: 'Intermediate' },
-        { name: 'Docker', icon: SiDocker, level: 'Intermediate' },
-        { name: 'Redis', icon: SiRedis, level: 'Intermediate' },
+        { name: 'AWS', icon: SiAmazon, level: 'Advanced' },
+        { name: 'Docker', icon: SiDocker, level: 'Advanced' },
+        { name: 'Redis', icon: SiRedis, level: 'Advanced' },
         { name: 'Git', icon: SiGit, level: 'Expert' },
         { name: 'Jest', icon: SiJest, level: 'Advanced' }
       ]
